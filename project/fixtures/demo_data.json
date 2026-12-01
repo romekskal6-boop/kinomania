@@ -1,0 +1,2406 @@
+[
+{
+ "model": "accounts.film",
+ "pk": 46,
+ "fields": {
+  "title": "Clayface",
+  "description": "„Clayface” ukazuje przerażającą przemianę mężczyzny z wschodzącej gwiazdy Hollywood w oszpeconą ofiarę szukającą zemsty, w historii, która zgłębia utratę człowieczeństwa i zniszczenie wynikające z wszechogarniającej obsesji.",
+  "premiere_date": "2026-10-19",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 47,
+ "fields": {
+  "title": "Resident Evil",
+  "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez góry rozprasza się i potrąca kobietę. Gdy próbuje zawieźć ją do szpitala, odkrywa, że mieszkańcy miasta zaczynają przemieniać się w groteskowe stworzenia.",
+  "premiere_date": "2026-09-16",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 48,
+ "fields": {
+  "title": "Street Fighter. Uliczny wojownik",
+  "description": "Akcja filmu rozgrywa się w 1993 roku. Skłóceni wojownicy Ryu i Ken Masters ponownie stają do walki, gdy tajemnicza Chun-Li rekrutuje ich do kolejnego turnieju World Warrior Tournament: brutalnej walki na pięści. Jednak za tą walką kryje się spisek, który zmusza ich do zmierzenia się ze sobą i demonami przeszłości. Jeśli tego nie zrobią, będzie to oznaczało koniec gry!",
+  "premiere_date": "2026-10-13",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 49,
+ "fields": {
+  "title": "Zobaczysz wszystko",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-16",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 50,
+ "fields": {
+  "title": "Digger",
+  "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+  "premiere_date": "2026-09-28",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 51,
+ "fields": {
+  "title": "Inna mamusia",
+  "description": "Dorastająca pośród małżeńskich konfliktów rodziców ośmioletnia Bela staje twarzą w twarz ze złowrogą istotą wychodzącą z jej szafy.",
+  "premiere_date": "2026-10-07",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 52,
+ "fields": {
+  "title": "Runner",
+  "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem Bishopem wyrusza w drogę, która szybko zamienia się w desperacki wyścig z czasem.",
+  "premiere_date": "2026-09-07",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 53,
+ "fields": {
+  "title": "The Social Reckoning. W sieci konsekwencji",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-07",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 54,
+ "fields": {
+  "title": "Upadek wieloryba",
+  "description": "Po śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wieloryba, dysponując zapasem tlenu na zaledwie godzinę, Jay musi wykorzystać wszystko, czego nauczył go ojciec, by zachować zimną krew, przetrwać i znaleźć sposób, by się uwolnić.",
+  "premiere_date": "2026-10-14",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 55,
+ "fields": {
+  "title": "W sercu dziczy",
+  "description": "Po tragicznej katastrofie lotniczej, oficer sił specjalnych James Belmont i jego pies bojowy Odin znajdują się w samym sercu alaskańskiej dziczy. Razem są zmuszeni do brutalnej walki o przetrwanie w obliczu żywiołów.",
+  "premiere_date": "2026-09-19",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 56,
+ "fields": {
+  "title": "Rozważna i romantyczna",
+  "description": "Urocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
+  "premiere_date": "2026-09-23",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 57,
+ "fields": {
+  "title": "Verity. Coraz większy mrok",
+  "description": "Lowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z Jeremym, mężem mocodawczyni, stają się coraz bardziej niejednoznaczne. W obliczu serii śmiertelnie niebezpiecznych rodzinnych tajemnic Lowen próbuje oddzielić fikcję od rzeczywistości.",
+  "premiere_date": "2026-09-30",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 58,
+ "fields": {
+  "title": "Zapomniana Wyspa",
+  "description": "Podczas świętowania ostatniej wspólnej nocy, Jo i Raissa natrafiają na tajemniczy portal, który przenosi je na fantastyczną wyspę Nakali, pełną magicznych i mitycznych stworzeń, o których słuchały w opowieściach swoich filipińskich rodzin. Niektóre z tych postaci staną się przyjaciółmi, inne wrogami. Jo i Raissa muszą stawić czoła najgroźniejszemu stworzeniu na wyspie. Kiedy odkryją, że wspomnienia całej ich przyjaźni są ceną za powrót do domu, Jo i Raissa będą ścigać się, by znaleźć sposób na opuszczenie wyspy, zanim zapomną o sobie na zawsze.",
+  "premiere_date": "2026-09-10",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 59,
+ "fields": {
+  "title": "Klara i Słońce",
+  "description": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną duszę. Josie ma trudną relację ze swoją matką (Amy Adams), a to właśnie Klara zaczyna uzdrawiać rodzinę i wnosić światło do skomplikowanego świata Josie. Klara i słońce to pełna nadziei opowieść o przyjaźni w czasach, gdy technologia sprawia, że czujemy się coraz bardziej samotni.",
+  "premiere_date": "2026-10-21",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 60,
+ "fields": {
+  "title": "ஜெயிலர் 2",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-14",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 61,
+ "fields": {
+  "title": "Primetime",
+  "description": "Chris Hansen, charyzmatyczny reporter, przenika do podziemnego świata przestępczego i pragnie zmienić oblicze telewizji. Z czasem jednak ulega własnej obsesji i w drodze na szczyt popularności zaczyna zatracać swój pierwotny cel.",
+  "premiere_date": "2026-09-23",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 62,
+ "fields": {
+  "title": "Rolling Loud. Film",
+  "description": "Ojciec podejmuje złą decyzję rodzicielską, zabierając swojego małego syna na szalony festiwal hip-hopowy, co wywołuje chaos, gdy muszą zmierzyć się z tłumem, bezpieczeństwem i dynamiką rodziny z ekscentrycznymi towarzyszami.",
+  "premiere_date": "2026-10-02",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 63,
+ "fields": {
+  "title": "Twoje imię.",
+  "description": "Mitsuha i Taki nie znają się i prowadzą zupełnie odmienne życia. Kiedy jednak Mitsuha pragnie opuścić swoje górskie miasteczko i zamieszkać w tętniącym życiem Tokio, między nimi rodzi się osobliwa więź. Mitsuha śni, że jest chłopakiem mieszkającym w Tokio, a Taki o tym, że jest dziewczyną z wiejskiego miasteczka, którego nigdy nie odwiedził. Co znaczy ta nowoodkryta więź? I w jaki sposób połączy ich losy?",
+  "premiere_date": "2016-07-01",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 64,
+ "fields": {
+  "title": "Hot Spot",
+  "description": "Akcja rozgrywa się w niedalekiej przyszłości, gdzie porządek społeczny wyznacza świadoma sztuczna inteligencja. Prywatny detektyw prowadzi śledztwo w sprawie morderstwa i trafia na grupę rebeliantów zdolnych podważyć władzę cyfrowego systemu. Im głębiej wnika w sprawę, tym bardziej przekonuje się, że w świecie zarządzanym przez algorytmy nic nie jest tym, czym się wydaje.",
+  "premiere_date": "2026-08-21",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 65,
+ "fields": {
+  "title": "Ali G: Kto ja jezdem?",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-22",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 66,
+ "fields": {
+  "title": "NAZA",
+  "description": "Film nakręcony nocą na dachach Tel Awiwu szczegółowo ukazuje systemy stojące za zaplanowanymi masowymi mordami palestyńskich cywilów w Strefie Gazy dokonywanymi przez Izrael.",
+  "premiere_date": "2026-09-25",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 67,
+ "fields": {
+  "title": "Dziecięcy świat",
+  "description": "Czworo dzieci mieszka z matką w małym mieszkaniu. Żadne z nich nie zna swojego ojca. Pewnego dnia matka odchodzi, pozostawiając po sobie jedynie trochę pieniędzy i krótki liścik.",
+  "premiere_date": "2004-08-07",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 68,
+ "fields": {
+  "title": "Bleach: Fade to Black",
+  "description": "Wysłany do Społeczeństwa Dusz Ichigo zostaje zaatakowany przez Shinigami, którzy stracili wspomnienia z nim związane.",
+  "premiere_date": "2008-12-13",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 69,
+ "fields": {
+  "title": "하이브 치어링 파티",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-24",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 70,
+ "fields": {
+  "title": "Rose",
+  "description": "W zawierusze wojny trzydziestoletniej, tajemniczy żołnierz pojawia się w odosobnionej protestanckiej wiosce, podając się za spadkobiercę dawno opuszczonego dworu. Jego dążenie do uznania i akceptacji komplikuje jego sekret: pod fałszywą tożsamością, fałszywym nazwiskiem i pod pretekstem fałszywej płci, przedostaje się do wioski. Aby jednak osiągnąć swoje cele, Rose, bo tak naprawdę nazywa się żołnierz, nie cofnie się przed niczym.",
+  "premiere_date": "2026-04-17",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 71,
+ "fields": {
+  "title": "LINKIN PARK: UNSHATTER",
+  "description": "Po siedmioletniej przerwie, będącej następstwem bolesnej straty ukochanego członka zespołu, Chestera Benningtona, pozostali członkowie LINKIN PARK próbują odnaleźć swoją drogę naprzód. Wspólna historia i trwała przyjaźń, połączone ze świeżym spojrzeniem dwóch nowych członków zespołu, budzą na nowo twórczą energię i prowadzą ich w transformacyjną podróż ku artystycznej odnowie. Film UNSHATTER towarzyszy zespołowi od kameralnych sesji studyjnych w 2022 roku, przez premierę przełomowego albumu FROM ZERO, aż po spektakularny koncert w São Paulo. Produkcja łączy unikatowe, wcześniej niepublikowane materiały archiwalne, elektryzujące fragmenty wyprzedanych koncertów oraz szczere wywiady z członkami zespołu i fanami. To surowa i pełna emocji opowieść o tym, co naprawdę oznacza zacząć wszystko od nowa.",
+  "premiere_date": "2026-09-30",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 72,
+ "fields": {
+  "title": "The Last Whale Singer",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-02-12",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 73,
+ "fields": {
+  "title": "Bleach: Hell Verse",
+  "description": "Ichigo wyrusza do Piekła, aby ocalić porwaną siostrę.",
+  "premiere_date": "2010-12-04",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 74,
+ "fields": {
+  "title": "Obcy",
+  "description": "Algier, 1938. Meursault, młody mężczyzna po trzydziestce, skromny pracownik, chowa matkę bez okazywania najmniejszych emocji. Następnego dnia nawiązuje romans z Marie, koleżanką z pracy. Potem wraca do normalnego życia. Jednak jego sąsiad, Raymond Sintès, zakłóca jego codzienną rutynę, wciągając go w podejrzane romanse, które kulminują w tragedii na plaży, w palącym słońcu...",
+  "premiere_date": "2025-10-29",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 75,
+ "fields": {
+  "title": "Kura",
+  "description": "Nasza pierzasta bohaterka ucieka z klatki bateryjnej. Znajduje schronienie w podupadłej restauracji na greckim wybrzeżu. Tam odkrywa miłość, poznaje ludzką hierarchię i walczy o ochronę swoich jaj przed chciwym właścicielem. Kura jest świadkiem kradzieży, przemytu i brudnych interesów. Zwierzęca bohaterka, której walka o macierzyństwo odzwierciedla chaotyczne kompromisy i ciche bitwy ludzkiego życia.",
+  "premiere_date": "2026-02-20",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 76,
+ "fields": {
+  "title": "Lalka",
+  "description": "Warszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza w labirynt arystokratycznych salonów, gdzie każdy gest może być początkiem intrygi, a każde słowo – zapowiedzią zdrady. Stający na jego drodze rywale, niespodziewane sojusze i dramatyczne wybory wystawią na próbę jego marzenia i wiarę w ludzi.",
+  "premiere_date": "2026-09-30",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 77,
+ "fields": {
+  "title": "Bleach: Memories Of Nobody",
+  "description": "Ichigo poznaje tajemniczą Shinigami, którą ochrania przed Ganryu i jego najemnikami.",
+  "premiere_date": "2006-12-16",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 78,
+ "fields": {
+  "title": "Le Chant des forêts",
+  "description": "Mężczyzna idzie, z plecakiem na plecach, laską w ręku, ciężką, ciepłą kurtką przerzuconą przez ramiona, w głąb starego, omszałego lasu. Ani wiatr, ani mgła, ani nawet śnieg nie zatrzymają go w kroku, gdy dociera do swojej kryjówki, swojej kryjówki: jodły. Prześlizgując się pod jej niskimi gałęziami, mężczyzna znika, a świat się budzi. Świat zwierząt. Stary mędrzec zaprasza nas do podzielenia się z nim silnymi emocjami, tymi, które czuł podczas tysięcy kryjówek. Nadszedł czas, aby podzielił się swoją wiedzą, wspomnieniami z najpiękniejszych spotkań z dziką przyrodą. Podczas podróży przez nasze lokalne lasy obudzi w nas zmysły, a dokładniej poezję dzikiego świata, poezję, którą przekazał swojemu synowi w wieku 12 lat i którą pewnego dnia może przekazać swojemu wnukowi.",
+  "premiere_date": "2025-12-17",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 79,
+ "fields": {
+  "title": "Bleach: The DiamondDust Rebellion",
+  "description": "Ichigo i jego przyjaciele poszukują złodziei ważnego dla Społeczności Dusz artefaktu, aby oczyścić z zarzutu zdrady kapitana Hitsugayę.",
+  "premiere_date": "2007-12-22",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 80,
+ "fields": {
+  "title": "Luna i rozgadana świnka",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-07-22",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 81,
+ "fields": {
+  "title": "투모로우바이투게더 월드 투어 ‘액트 : 투모로우'",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-24",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 82,
+ "fields": {
+  "title": "Kapitan ucieka",
+  "description": "Brak opisu.",
+  "premiere_date": "2023-01-05",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 83,
+ "fields": {
+  "title": "Syrenka Picassa",
+  "description": "Mary, młoda kobieta, przypadkowo odkrywa Syrenkę narysowaną na ścianie swojego małego mieszkania w Warszawie. Okazuje się, że narysował ją Pablo Picasso podczas swojej wizyty w roku 1948! Za ścianą mieszka Radomski, starszy mężczyzna, który pamięta wizytę Picassa. Odkrycie Syrenki wcale mu się nie podoba.",
+  "premiere_date": "2026-10-23",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 84,
+ "fields": {
+  "title": "세븐틴 월드 투어 '뉴_'",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-24",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.film",
+ "pk": 85,
+ "fields": {
+  "title": "Awake",
+  "description": "Brak opisu.",
+  "premiere_date": "2026-10-12",
+  "rezyser": null,
+  "poster": "",
+  "gatunki": [],
+  "aktorzy": []
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 41,
+ "fields": {
+  "film": 46,
+  "tmdb_id": 1400940,
+  "genre": "Horror, Thriller, Sci-Fi",
+  "runtime": 109,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+  "trailer_key": "",
+  "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik, Francesca Corney, Ruby Sear, Wil Coban",
+  "tmdb_rating": 7.446
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 42,
+ "fields": {
+  "film": 47,
+  "tmdb_id": 1423191,
+  "genre": "Horror, Sci-Fi, Przygodowy",
+  "runtime": 95,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/qkAwiwIrVrJQHwE4BhewiD6DUAh.jpg",
+  "trailer_key": "",
+  "cast": "Austin Abrams, Paul Walter Hauser, Kali Reis, Zach Cherry, Johnno Wilson, Shaun W. Loeser, Zach Cregger, Emily Piggford",
+  "tmdb_rating": 7.314
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 43,
+ "fields": {
+  "film": 48,
+  "tmdb_id": 1153576,
+  "genre": "Akcja, Fantasy",
+  "runtime": 125,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/qRN8eqYwG6HPSy0i3fKzuLrUOhp.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/oMnncMmgzAhIAJ8I1gv0dugguQv.jpg",
+  "trailer_key": "",
+  "cast": "Andrew Koji, Noah Centineo, Callina Liang, David Dastmalchian, Andrew Schulz, Joe Anoa'i, Cody Rhodes, Jason Momoa",
+  "tmdb_rating": 6.422
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 44,
+ "fields": {
+  "film": 49,
+  "tmdb_id": 1765072,
+  "genre": "Dokumentalny",
+  "runtime": 174,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/nhIL3O4W9h5V5JbNQm7yjoDk3So.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/jIW5nxjWLcfZvYBLNTiGi5me3Vw.jpg",
+  "trailer_key": "",
+  "cast": "Elizabeth Holmes, Nathan Fielder, Billy Evans, Amanda Seyfried, Christopher Abbott, Lance Oppenheim, Christian Rasmus Holmes IV, Noel Anne",
+  "tmdb_rating": 9.1
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 45,
+ "fields": {
+  "film": 50,
+  "tmdb_id": 1248832,
+  "genre": "Komedia, Dramat",
+  "runtime": 106,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/vC5IxhgO6cVmw9O4QgkraRzfHvh.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+  "trailer_key": "",
+  "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, Jesse Plemons, Robert John Burke, Emma D'Arcy",
+  "tmdb_rating": 7.5
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 46,
+ "fields": {
+  "film": 51,
+  "tmdb_id": 1400837,
+  "genre": "Horror",
+  "runtime": 93,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/tppJP0lxImTmHD8wNXtPqUsg4Ah.jpg",
+  "trailer_key": "",
+  "cast": "Jessica Chastain, Jay Duplass, Arabella Olivia Clark, Karen Allen, Arian Moayed, Dichen Lachman, Sean Kaufman, Adam Silver",
+  "tmdb_rating": 5.835
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 47,
+ "fields": {
+  "film": 52,
+  "tmdb_id": 1377237,
+  "genre": "Akcja, Komedia",
+  "runtime": 97,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
+  "trailer_key": "",
+  "cast": "Alan Ritchson, Owen Wilson, Rodrigo Santoro, Leila George, Kate Box, Peta Sergeant, Cecilia Toussaint, Geraldine Hakewill",
+  "tmdb_rating": 8.336
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 48,
+ "fields": {
+  "film": 53,
+  "tmdb_id": 1281331,
+  "genre": "Dramat, Thriller",
+  "runtime": 113,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/7jK6NuxVg1XuEV7UdNa6KO03IgZ.jpg",
+  "trailer_key": "",
+  "cast": "Mikey Madison, Jeremy Allen White, Jeremy Strong, Betty Gilpin, Bill Burr, Wunmi Mosaku, Billy Magnussen, Gbenga Akinnagbe",
+  "tmdb_rating": 7.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 49,
+ "fields": {
+  "film": 54,
+  "tmdb_id": 1255833,
+  "genre": "Thriller",
+  "runtime": 106,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/nNLkx2EXGLVh8C6qLGtNMb1ZnK8.jpg",
+  "trailer_key": "",
+  "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy, Emily Rudd, Kamy D. Bruder, Mark Meloro Jr.",
+  "tmdb_rating": 6.626
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 50,
+ "fields": {
+  "film": 55,
+  "tmdb_id": 1263337,
+  "genre": "Przygodowy, Thriller",
+  "runtime": 101,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/eGRIWQswCb5Jz1KHrT4ir1dXxDD.jpg",
+  "trailer_key": "",
+  "cast": "Brad Pitt, J.K. Simmons, Anna Lambe, Justin Melnick, Shaun DeZern",
+  "tmdb_rating": 7.332
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 51,
+ "fields": {
+  "film": 56,
+  "tmdb_id": 1503762,
+  "genre": "Dramat, Romans",
+  "runtime": 131,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
+  "trailer_key": "",
+  "cast": "Daisy Edgar-Jones, Esmé Creed-Miles, Caitríona Balfe, Bodhi Rae Breathnach, Frank Dillane, Herbert Nordrum, George MacKay, Fiona Shaw",
+  "tmdb_rating": 7.2
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 52,
+ "fields": {
+  "film": 57,
+  "tmdb_id": 1283515,
+  "genre": "Tajemnica, Thriller",
+  "runtime": 117,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
+  "trailer_key": "",
+  "cast": "Anne Hathaway, Dakota Johnson, Josh Hartnett, Brady Wagner, Ismael Cruz Cordova, Ирина Дворовенко, Sienna Kulovitz, K.K. Moggie",
+  "tmdb_rating": 6.4
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 53,
+ "fields": {
+  "film": 58,
+  "tmdb_id": 1465063,
+  "genre": "Animacja, Przygodowy, Fantasy, Komedia, Familijny",
+  "runtime": 109,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/qwadRpdhFWV7Pc7NKQq3JYZLrWf.jpg",
+  "trailer_key": "",
+  "cast": "H.E.R., Liza Soberano, Dave Franco, Jenny Slate, Manny Jacinto, Lea Salonga, Dolly de Leon, Jo Koy",
+  "tmdb_rating": 7.644
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 54,
+ "fields": {
+  "film": 59,
+  "tmdb_id": 858035,
+  "genre": "Sci-Fi, Dramat",
+  "runtime": 116,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/s4E7NDJCOG3wqc5psv2RLr9QfUm.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+  "trailer_key": "",
+  "cast": "Jenna Ortega, Mia Tharia, Amy Adams, Natasha Lyonne, Aran Murphy, Rachel House, Steve Buscemi, Davida McKenzie",
+  "tmdb_rating": 5.7
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 55,
+ "fields": {
+  "film": 60,
+  "tmdb_id": 1234139,
+  "genre": "Akcja, Komedia",
+  "runtime": 163,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/zpHTOdRl7GEPqFsDGqsN6Hi9Ylt.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+  "trailer_key": "",
+  "cast": "ரஜினிகாந்த், S. J. Suryah, Suraj Venjaramoodu, Ramya Krishnan, Vidya Balan, Namo Narayanan, யோகி பாபு, Mirnaa",
+  "tmdb_rating": 8.105
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 56,
+ "fields": {
+  "film": 61,
+  "tmdb_id": 1375441,
+  "genre": "Dramat, Thriller",
+  "runtime": 110,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+  "trailer_key": "RDtJ-flSTD0",
+  "cast": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher, Phoebe Bridgers, Victor Brunette, Bokeem Woodbine, Michael Chachere",
+  "tmdb_rating": 6.8
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 57,
+ "fields": {
+  "film": 62,
+  "tmdb_id": 1336166,
+  "genre": "Komedia",
+  "runtime": 95,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/58g8ht8PKPB2BIKJDOMq7fVj8T1.jpg",
+  "trailer_key": "",
+  "cast": "Owen Wilson, Matt Rife, Christian Convery, Jolene, Christine Ko, Travis Scott, Olivia Luccardi, Dani Oliveros",
+  "tmdb_rating": 8.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 58,
+ "fields": {
+  "film": 63,
+  "tmdb_id": 372058,
+  "genre": "Animacja, Romans, Dramat",
+  "runtime": 106,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/tsnv8sUhfDKJvSovaux9mWHyVVq.jpg",
+  "trailer_key": "",
+  "cast": "神木隆之介, 上白石萌音, 成田凌, 悠木碧, 島﨑信長, 石川界人, 谷花音, てらそままさき",
+  "tmdb_rating": 8.5
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 59,
+ "fields": {
+  "film": 64,
+  "tmdb_id": 813418,
+  "genre": "Sci-Fi, Akcja, Kryminał, Fantasy, Thriller",
+  "runtime": 101,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/mATo9RWAc7IWGVbetpmmKJqWDiJ.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/m8mnK5TqA4UpGTVHjzw1tHs3G34.jpg",
+  "trailer_key": "",
+  "cast": "Andrzej Konopka, Noomi Rapace, Reika Kirishima, Filippa Kaye, George Aurimas Cris, Νίκη Σερέτη, Έκτορας Λιάτσος, Ράσμη Τσόπελα",
+  "tmdb_rating": 4.2
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 60,
+ "fields": {
+  "film": 65,
+  "tmdb_id": 1727734,
+  "genre": "Komedia",
+  "runtime": 89,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/hJcGJLi34zE4RhzsiDR6f7pw50K.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/ryBlb6XdU02fp0EZWVKDaqFjFvz.jpg",
+  "trailer_key": "",
+  "cast": "Sacha Baron Cohen, Morgana Robinson, A$AP Rocky, Rihanna, C. Stewart Rodeheaver, Allan Lichtman, George Santos, Clive Russell",
+  "tmdb_rating": 6.8
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 61,
+ "fields": {
+  "film": 66,
+  "tmdb_id": 1755291,
+  "genre": "Dokumentalny, Wojenny",
+  "runtime": 77,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
+  "trailer_key": "",
+  "cast": "Yuval Abraham, Binjamin Netanjahu",
+  "tmdb_rating": 8.085
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 62,
+ "fields": {
+  "film": 67,
+  "tmdb_id": 2517,
+  "genre": "Dramat",
+  "runtime": 141,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/gCD0eMZW1pUitLzH93WYWJYQgGk.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/gyKXQi9zWRQqa1qbXngUk4W0Skh.jpg",
+  "trailer_key": "",
+  "cast": "柳楽優弥, 北浦愛, 木村飛影, 清水萌々子, 韓英恵, YOU, 加瀬亮, 串田和美",
+  "tmdb_rating": 8.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 63,
+ "fields": {
+  "film": 68,
+  "tmdb_id": 17165,
+  "genre": "Akcja, Animacja, Fantasy, Dramat",
+  "runtime": 94,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/4RnhZgXAwvPR1P3MYj3rLfW3kts.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/14VhFcofaLd1tKJ6831jf8i3mLO.jpg",
+  "trailer_key": "",
+  "cast": "森田成一, 折笠富美子, 伊藤健太郎, Aya Hirano, 神谷浩史, 真殿光昭, 福山潤, 山口太郎",
+  "tmdb_rating": 7.1
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 64,
+ "fields": {
+  "film": 69,
+  "tmdb_id": 1797226,
+  "genre": "Muzyczny",
+  "runtime": 60,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/rUzXvbNRIEs9r5qkh2reIGyPHCN.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/8udWFUoL5NxqKR1xtYinhcxY3gn.jpg",
+  "trailer_key": "",
+  "cast": "알엠, 진, 슈가, 제이홉, 지민, 뷔, 정국, 에스쿱스",
+  "tmdb_rating": 0.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 65,
+ "fields": {
+  "film": 70,
+  "tmdb_id": 1176962,
+  "genre": "Dramat, Historyczny, Wojenny",
+  "runtime": 94,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/flnb7COkqD4dZNZiCacNkai22vz.jpg",
+  "trailer_key": "",
+  "cast": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek, Godehard Giese, Maria Dragus, Larisa Faber, Annalisa Hohl",
+  "tmdb_rating": 7.7
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 66,
+ "fields": {
+  "film": 71,
+  "tmdb_id": 1388805,
+  "genre": "Muzyczny, Dokumentalny",
+  "runtime": 108,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/uL1HCc4wmcFcSr1zS3kXX3CNUeE.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
+  "trailer_key": "",
+  "cast": "Mike Shinoda, Emily Armstrong, Joe Hahn, Dave Farrell, Colin Brittain, Alex Feder, Brad Delson, Mark Hoppus",
+  "tmdb_rating": 9.2
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 67,
+ "fields": {
+  "film": 72,
+  "tmdb_id": 677558,
+  "genre": "Animacja, Przygodowy, Familijny",
+  "runtime": 91,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/l57zMmISH0SCWsXR7iorceZTm8y.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/yIDPrKCgiG49cULhITKxeZywISe.jpg",
+  "trailer_key": "",
+  "cast": "Vincent Tong, Bruce Dinsmore, Jenna Wheeler-Hughes, Priyanka, Chimwemwe Miller, Jen Viens, Lisa Ortiz, Elizabeth Neale",
+  "tmdb_rating": 7.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 68,
+ "fields": {
+  "film": 73,
+  "tmdb_id": 73245,
+  "genre": "Akcja, Animacja, Fantasy, Przygodowy",
+  "runtime": 94,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/nuQSpGRKJkxnLOMWzZD8UZ6E92B.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/AiLSarzGTF2r5XEIvn1lLtlOahq.jpg",
+  "trailer_key": "",
+  "cast": "森田成一, 折笠富美子, 杉山紀彰, 安元洋貴, 松岡由貴, 置鮎龍太郎, 伊藤健太郎, 塚田正昭",
+  "tmdb_rating": 7.6
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 69,
+ "fields": {
+  "film": 74,
+  "tmdb_id": 1429348,
+  "genre": "Dramat, Kryminał",
+  "runtime": 120,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/aTjFGxR7K32HPxrdvJOVeXX1UCe.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/7hpPl0WVyy3w9JfIfalDLkRBj3E.jpg",
+  "trailer_key": "",
+  "cast": "Benjamin Voisin, Rebecca Marder, Pierre Lottin, Denis Lavant, Swann Arlaud, Christophe Malavoy, Nicolas Vaude, Jean-Charles Clichet",
+  "tmdb_rating": 6.8
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 70,
+ "fields": {
+  "film": 75,
+  "tmdb_id": 1382513,
+  "genre": "Przygodowy, Dramat",
+  "runtime": 96,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/ii2Ox8CZeZ4yifffFLsR9Rp0kfR.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/rvzsbpuC4Don5Czv7pHOxsj6mln.jpg",
+  "trailer_key": "",
+  "cast": "Γιάννης Κοκιασμένος, Μαρία Διακοπαναγιώτου, Αργύρης Πανταζάρας, Αντώνης Καφετζόπουλος, Αντώνης Τσιοτσιόπουλος, Machmout Bamerni, Χρόνης Μπαρμπάριαν, Nikos Kattis",
+  "tmdb_rating": 6.915
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 71,
+ "fields": {
+  "film": 76,
+  "tmdb_id": 1321666,
+  "genre": "Romans, Dramat",
+  "runtime": 162,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
+  "trailer_key": "_yWMFUlhWCc",
+  "cast": "Marcin Dorociński, Kamila Urzędowska, Marek Kondrat, Andrzej Seweryn, Krystyna Janda, Maria Dębska, Mateusz Damięcki, Agata Kulesza",
+  "tmdb_rating": 7.5
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 72,
+ "fields": {
+  "film": 77,
+  "tmdb_id": 15575,
+  "genre": "Fantasy, Animacja, Sci-Fi",
+  "runtime": 87,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/5VhdliaIS5Y4QQRDT0jpxfJQdfM.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/zRD0KfrIEyIneKUfumgsPl9fjo0.jpg",
+  "trailer_key": "",
+  "cast": "森田成一, 折笠富美子, 斎藤千和, 川上とも子, 奥田啓人, 真殿光昭, Hiroshi Matsumoto, 沢海陽子",
+  "tmdb_rating": 6.9
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 73,
+ "fields": {
+  "film": 78,
+  "tmdb_id": 1309373,
+  "genre": "Dokumentalny",
+  "runtime": 95,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/aUoZx5eljCac6fhKK4dafIvTYDY.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/5rcsd0iGbsQ6DFTI3HclJPJzY9K.jpg",
+  "trailer_key": "",
+  "cast": "Michel Munier, Simon Munier, Vincent Munier",
+  "tmdb_rating": 7.9
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 74,
+ "fields": {
+  "film": 79,
+  "tmdb_id": 17101,
+  "genre": "Akcja, Animacja, Thriller",
+  "runtime": 95,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/vmuvk8DSUyk6IUyrvgyxZAAITmP.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/o0RPLurVbRI1iJZLXSAo4u1ZgdZ.jpg",
+  "trailer_key": "",
+  "cast": "森田成一, 朴璐美, 石田彰, 折笠富美子, 伊藤健太郎, 松谷彼哉, 塚田正昭, 久川綾",
+  "tmdb_rating": 6.8
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 75,
+ "fields": {
+  "film": 80,
+  "tmdb_id": 1151265,
+  "genre": "Animacja, Przygodowy, Fantasy",
+  "runtime": 88,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/jqiFaPLr3f6MLjHI7dPzEvJRwag.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/fjBV5T09VspJVVe0eBlqJrZWW7u.jpg",
+  "trailer_key": "",
+  "cast": "Louane, Jamel Debbouze, Grégoire Ludig, Patrick Brûll, Clémentine Domptail, Pauline Moulène, Érik Stouvenaker, Kaycie Chase",
+  "tmdb_rating": 8.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 76,
+ "fields": {
+  "film": 81,
+  "tmdb_id": 1688795,
+  "genre": "Muzyczny, Dokumentalny",
+  "runtime": 97,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/35hGgrsbnpuex4XpdAlnQG1ssvk.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/aRoPHxYzfQjCLxSp4H4sJANNmou.jpg",
+  "trailer_key": "",
+  "cast": "수빈, 연준, 범규, 태현, 휴닝카이",
+  "tmdb_rating": 0.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 77,
+ "fields": {
+  "film": 82,
+  "tmdb_id": 818621,
+  "genre": "Thriller, Dramat, Fantasy",
+  "runtime": 125,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/b2BuIEIEjcvc6QN6Pum8XZsufrY.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/dvJGSQxKNHyppSm7mD2bVfyupHO.jpg",
+  "trailer_key": "",
+  "cast": "Jurij Borisow, Тимофей Трибунцев, Никита Кукушкин, Александр Яценко, Наталья Кудряшова, Виктория Толстоганова, Анастасия Уколова, Виталия Корниенко",
+  "tmdb_rating": 6.7
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 78,
+ "fields": {
+  "film": 83,
+  "tmdb_id": 1707431,
+  "genre": "Komedia, Dramat",
+  "runtime": 95,
+  "backdrop_url": "",
+  "poster_url": "https://image.tmdb.org/t/p/w500/nPEE3ALu3XTmisrVQRb4dHXHAAz.jpg",
+  "trailer_key": "",
+  "cast": "Magdalena Koleśnik, Andrzej Seweryn, Dominika Kluźniak, Maciej Musiał, Olgierd Łukaszewicz, Małgorzata Zajączkowska, Piotr Głowacki, Oscar Martin",
+  "tmdb_rating": 0.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 79,
+ "fields": {
+  "film": 84,
+  "tmdb_id": 1797200,
+  "genre": "Muzyczny, Dokumentalny",
+  "runtime": 103,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/7aIA1FYNwowpAhYEBTxDlbjZqUa.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/p3SW5xiKdUJ0zIY3hMyyCQ6tcru.jpg",
+  "trailer_key": "",
+  "cast": "에스쿱스, 조슈아, 文俊辉, 디에잇, 민규, 도겸, 승관, 버논",
+  "tmdb_rating": 0.0
+ }
+},
+{
+ "model": "accounts.filmextra",
+ "pk": 80,
+ "fields": {
+  "film": 85,
+  "tmdb_id": 1769370,
+  "genre": "Dokumentalny, Animacja",
+  "runtime": 5,
+  "backdrop_url": "https://image.tmdb.org/t/p/original/xNxK9082pgSgrxQMBSMLuza1bbL.jpg",
+  "poster_url": "https://image.tmdb.org/t/p/w500/9HohzOBPauFu4A0nmwfTDS9x2ht.jpg",
+  "trailer_key": "",
+  "cast": "Mahmoud Khalil",
+  "tmdb_rating": 0.0
+ }
+},
+{
+ "model": "accounts.sala",
+ "pk": 1,
+ "fields": {
+  "nazwa": "Sala 1",
+  "liczba_rzedow": 10,
+  "miejsca_w_rzedzie": 12
+ }
+},
+{
+ "model": "accounts.sala",
+ "pk": 2,
+ "fields": {
+  "nazwa": "Sala 2",
+  "liczba_rzedow": 20,
+  "miejsca_w_rzedzie": 15
+ }
+},
+{
+ "model": "accounts.sala",
+ "pk": 3,
+ "fields": {
+  "nazwa": "Sala 3",
+  "liczba_rzedow": 10,
+  "miejsca_w_rzedzie": 12
+ }
+},
+{
+ "model": "accounts.sala",
+ "pk": 4,
+ "fields": {
+  "nazwa": "Sala 4",
+  "liczba_rzedow": 10,
+  "miejsca_w_rzedzie": 12
+ }
+},
+{
+ "model": "accounts.sala",
+ "pk": 5,
+ "fields": {
+  "nazwa": "Sala 5",
+  "liczba_rzedow": 40,
+  "miejsca_w_rzedzie": 30
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 1,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 2,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 3,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 4,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 5,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 6,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 7,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 8,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 9,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 10,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 11,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 12,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 13,
+ "fields": {
+  "sala": 1,
+  "rzad": 1,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 14,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 15,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 16,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 17,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 18,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 19,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 20,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 21,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 22,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 23,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 24,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 25,
+ "fields": {
+  "sala": 1,
+  "rzad": 2,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 26,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 27,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 28,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 29,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 30,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 31,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 32,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 33,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 34,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 35,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 36,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 37,
+ "fields": {
+  "sala": 1,
+  "rzad": 3,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 38,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 39,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 40,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 41,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 42,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 43,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 44,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 45,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 46,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 47,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 48,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 49,
+ "fields": {
+  "sala": 1,
+  "rzad": 4,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 50,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 51,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 52,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 53,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 54,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 55,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 56,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 57,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 58,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 59,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 60,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 61,
+ "fields": {
+  "sala": 1,
+  "rzad": 5,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 62,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 63,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 64,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 65,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 66,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 67,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 68,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 69,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 70,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 71,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 72,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 73,
+ "fields": {
+  "sala": 1,
+  "rzad": 6,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 74,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 75,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 76,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 77,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 78,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 79,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 80,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 81,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 82,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 83,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 84,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 85,
+ "fields": {
+  "sala": 1,
+  "rzad": 7,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 86,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 87,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 88,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 89,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 90,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 91,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 92,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 93,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 94,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 95,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 96,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 97,
+ "fields": {
+  "sala": 1,
+  "rzad": 8,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 98,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 99,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 2
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 100,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 101,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 102,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 103,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 104,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 105,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 106,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 107,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 108,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 109,
+ "fields": {
+  "sala": 1,
+  "rzad": 9,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 110,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 1
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 111,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 3
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 112,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 4
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 113,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 5
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 114,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 6
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 115,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 7
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 116,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 8
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 117,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 9
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 118,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 10
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 119,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 11
+ }
+},
+{
+ "model": "accounts.miejsce",
+ "pk": 120,
+ "fields": {
+  "sala": 1,
+  "rzad": 10,
+  "numer": 12
+ }
+},
+{
+ "model": "accounts.typbiletu",
+ "pk": 1,
+ "fields": {
+  "nazwa": "Bilet ulgowy",
+  "cena": "10.00"
+ }
+},
+{
+ "model": "accounts.typbiletu",
+ "pk": 2,
+ "fields": {
+  "nazwa": "Bilet normalny",
+  "cena": "15.00"
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 1,
+ "fields": {
+  "category": "bar",
+  "name": "Popcorn mały",
+  "description": "Świeży popcorn na filmowy wieczór",
+  "price": "14.00",
+  "emoji": "🍿",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 2,
+ "fields": {
+  "category": "bar",
+  "name": "Popcorn duży",
+  "description": "Duża porcja popcornu do wspólnego oglądania",
+  "price": "21.00",
+  "emoji": "🍿",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 3,
+ "fields": {
+  "category": "bar",
+  "name": "Nachosy z sosem",
+  "description": "Chrupiące nachosy z dipem serowym",
+  "price": "19.00",
+  "emoji": "🧀",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 4,
+ "fields": {
+  "category": "bar",
+  "name": "Cola 0,5 l",
+  "description": "Schłodzony napój gazowany",
+  "price": "11.00",
+  "emoji": "🥤",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 5,
+ "fields": {
+  "category": "bar",
+  "name": "Woda niegazowana 0,5 l",
+  "description": "Woda mineralna",
+  "price": "8.00",
+  "emoji": "💧",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 6,
+ "fields": {
+  "category": "bar",
+  "name": "Lemoniada",
+  "description": "Orzeźwiająca lemoniada",
+  "price": "13.00",
+  "emoji": "🍋",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 7,
+ "fields": {
+  "category": "bar",
+  "name": "Zestaw kinowy",
+  "description": "Popcorn i napój w zestawie",
+  "price": "39.00",
+  "emoji": "🎬",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 8,
+ "fields": {
+  "category": "merch",
+  "name": "Koszulka KinoMania",
+  "description": "Koszulka z logo projektu",
+  "price": "79.00",
+  "emoji": "👕",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 9,
+ "fields": {
+  "category": "merch",
+  "name": "Kubek KinoMania",
+  "description": "Kubek dla fana kina",
+  "price": "39.00",
+  "emoji": "☕",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 10,
+ "fields": {
+  "category": "merch",
+  "name": "Torba KinoMania",
+  "description": "Materiałowa torba na co dzień",
+  "price": "49.00",
+  "emoji": "🛍️",
+  "active": true,
+  "stock": 100
+ }
+},
+{
+ "model": "accounts.shopproduct",
+ "pk": 11,
+ "fields": {
+  "category": "merch",
+  "name": "Brelok KinoMania",
+  "description": "Kinowy brelok kolekcjonerski",
+  "price": "29.00",
+  "emoji": "🔑",
+  "active": true,
+  "stock": 100
+ }
+}
+]

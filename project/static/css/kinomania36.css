@@ -1,0 +1,8 @@
+.km36-brand{display:flex!important;align-items:center!important;flex-shrink:0;line-height:1!important}.km36-brand img{display:block;width:clamp(172px,15vw,232px);height:auto;max-height:57px}.km7-product-art.km35-product-art,.km35-extra-image{background:radial-gradient(circle at 60% 35%,#154f34,#06130f 80%)}.km35-product-art img,.km35-extra-image img{object-fit:cover!important;transition:transform .3s ease}.km7-product:hover .km35-product-art img,.km7-product:hover .km35-extra-image img{transform:scale(1.035)}.km35-product-art span{font-size:11px!important}.km36-brand:focus-visible{outline:2px solid #00e676;outline-offset:4px}@media(max-width:650px){.km36-brand img{width:170px}}
+/* 36.2 — photographic merchandise */
+.km35-product-art span{display:none!important}
+.km7-product-art.km35-product-art,.km35-extra-image{background:#06130f!important;overflow:hidden}
+.km35-product-art img,.km35-extra-image img{width:100%;height:100%;object-fit:cover!important;object-position:center!important}
+.km7-product{border-color:#184333!important;box-shadow:0 8px 30px rgba(0,0,0,.16)}
+.km7-product:hover{border-color:#00e676!important;transform:translateY(-3px);transition:transform .2s,border-color .2s}
+.km36-brand img{width:clamp(172px,15vw,224px)!important}

@@ -1,0 +1,36 @@
+body {
+    background: black;
+}
+
+h1 {
+    color: #00ff41;
+}
+
+.movie-heroes {
+    position: fixed;
+    inset: 0;
+
+    background:
+        url('/media/backgrounds/batman.png') left center/25% no-repeat,
+        url('/media/backgrounds/joker.png') center left/25% no-repeat,
+        url('/media/backgrounds/vader.png') center right/25% no-repeat,
+        url('/media/backgrounds/spiderman.png') right center/25% no-repeat;
+
+    filter:
+        grayscale(100%)
+        brightness(0.25)
+        sepia(100%)
+        hue-rotate(60deg);
+
+    opacity: .4;
+
+    z-index: 0;
+}
+body {
+    background: black;
+    color: #00ff41;
+}
+
+h1 {
+    text-align: center;
+}

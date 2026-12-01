@@ -1,0 +1,6 @@
+Django>=5.2,<7
+Pillow>=10
+requests>=2.31
+qrcode>=8,<9
+
+reportlab>=4.0,<5

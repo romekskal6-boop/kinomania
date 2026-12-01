@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const v=document.getElementById('matrixHeroVideo');if(!v)return;document.addEventListener('visibilitychange',()=>{if(document.hidden){v.dataset.src=v.src;v.src='about:blank'}else if(v.dataset.src){v.src=v.dataset.src;delete v.dataset.src}})});

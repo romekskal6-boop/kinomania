@@ -1,0 +1,18 @@
+/* KinoMania 12: Premium cinema polish */
+:root{--km12-accent:#4cff8c;--km12-line:rgba(100,255,155,.17)}
+.km10-home{color:#eefaf3}
+.km10-hero{min-height:610px;isolation:isolate;border:1px solid var(--km12-line);box-shadow:0 30px 90px rgba(0,0,0,.35)}
+.km10-hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(2,9,7,.42),transparent 75%);z-index:1}
+.km10-hero-body{position:relative;z-index:3}
+.km10-hero-photo{z-index:0}
+.km11-video-layer{z-index:1;opacity:.46;pointer-events:none}
+.km10-hero h1{letter-spacing:-.045em;text-shadow:0 3px 25px rgba(0,0,0,.6)}
+.km10-primary,.km-btn{transition:transform .2s ease,box-shadow .2s ease}
+.km10-primary:hover,.km-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(45,255,120,.2)}
+.km10-film,.km10-spaces a{transition:transform .25s ease,border-color .25s ease}
+.km10-film:hover,.km10-spaces a:hover{transform:translateY(-5px)}
+.km10-poster img{transition:transform .45s ease}
+.km10-film:hover .km10-poster img{transform:scale(1.055)}
+.km10-section-heading h2,.km10-club h2{letter-spacing:-.035em}
+@media(max-width:760px){.km10-hero{min-height:520px}.km11-video-layer{display:none}}
+@media(prefers-reduced-motion:reduce){.km10-primary,.km-btn,.km10-film,.km10-spaces a,.km10-poster img{transition:none!important}}

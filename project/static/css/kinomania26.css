@@ -1,0 +1,10 @@
+/* KinoMania 26 — hero film switcher */
+.km26-showcase-controls{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:22px 0 10px;position:relative;z-index:6}
+.km26-showcase-navigation{display:flex;align-items:center;gap:10px}
+.km26-showcase-navigation button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(114,236,169,.45);background:rgba(2,18,13,.78);color:#e8fff4;cursor:pointer;font-size:20px;transition:background .2s,border-color .2s}
+.km26-showcase-navigation button:hover,.km26-showcase-navigation button:focus-visible{background:#17df8d;color:#05140e;border-color:#17df8d}
+#km26-counter{color:#b4d8c7;font-size:12px;letter-spacing:.14em;font-variant-numeric:tabular-nums;min-width:67px;text-align:center}
+#km26-hero-detail{color:#dcfff0;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.02em;border-bottom:1px solid rgba(114,236,169,.5);padding:8px 0}
+#km26-hero-detail:hover{color:#18f19c}
+.km17-hero [hidden]{display:none!important}
+@media(max-width:650px){.km26-showcase-controls{margin:14px 0 8px;gap:12px}.km26-showcase-navigation button{width:36px;height:36px}}

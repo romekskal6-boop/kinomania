@@ -1,0 +1,11 @@
+/* KinoMania / unified matrix design */
+:root{--bg:#030a07;--panel:#091810;--panel-hover:#10251a;--green:#35f88c;--green-dark:#17b865;--text:#edfff3;--text-muted:#a2bca9;--border:#204a33;--muted:#a2bca9}
+html{scroll-behavior:smooth}body{background:radial-gradient(ellipse at 55% 0%,#0c2618 0%,transparent 55%),#030a07;color:var(--text)}
+.main{max-width:1520px;margin-inline:auto}.navbar{box-shadow:0 12px 45px #0007}.nav-links a,.logout-btn{color:#c6dacb}.nav-links a:hover,.nav-links a:focus-visible{color:var(--green)}
+.matrix-hero{border-radius:14px;box-shadow:0 0 0 1px #14402a,0 30px 80px #0008}.matrix-visual{background:#020806}.matrix-video{z-index:1;filter:brightness(.83) saturate(.75)}.matrix-poster{z-index:0;opacity:.75}.matrix-shade{z-index:2}.matrix-grid{z-index:3;pointer-events:none}.matrix-hero-content{z-index:4}.matrix-bottom{z-index:5}.matrix-card-image,.km-card,.km-review,.km-detail,.km-filters,.km-dialog,.matrix-data{border-radius:10px;overflow:hidden}
+.matrix-card,.km-card{transition:transform .2s,border-color .2s}.matrix-card:hover,.km-card:hover{transform:translateY(-4px)}
+.matrix-button,.matrix-ghost,.km-btn,.btn-play,button[type=submit],.logout-btn{border-radius:7px;transition:background .2s,box-shadow .2s,transform .2s}.matrix-button:hover,.km-btn:hover{box-shadow:0 0 24px #35f88445}
+input,select,textarea{background:#08180f;color:#eaffef;border:1px solid #315840;border-radius:7px}input:focus,select:focus,textarea:focus{outline:2px solid #35f88c;outline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.matrix-hero:has(.matrix-video) .matrix-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#021009aa,transparent 75%);z-index:2;pointer-events:none}
+@media(max-width:800px){.matrix-video{width:190%;height:100%;min-width:190%}.matrix-hero{border-radius:9px}}

@@ -1,0 +1,15 @@
+/* KinoMania 11: muted background trailer, with image fallback */
+.km10-hero{isolation:isolate;overflow:hidden;position:relative}
+.km11-video-layer{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#07100e}
+.km11-video-layer iframe{position:absolute;top:50%;left:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);transform:translate(-50%,-50%);border:0;opacity:.52}
+.km10-hero-photo{z-index:0;pointer-events:none;opacity:.42}
+.km10-hero-body,.km10-hero-bottom{position:relative;z-index:2}
+.km10-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,10,8,.92),rgba(2,10,8,.53) 60%,rgba(2,10,8,.12));z-index:1;pointer-events:none}
+.km11-watch{cursor:pointer;font:inherit}
+.km-dialog{background:#06100d;color:white;border:1px solid #21db86;border-radius:18px;padding:52px 16px 16px;width:min(960px,94vw);max-width:94vw}
+.km-dialog::backdrop{background:rgba(0,0,0,.87)}
+#km-trailer-close{position:absolute;right:12px;top:10px;background:#153126;color:white;border:1px solid #21db86;border-radius:8px;padding:8px 14px;cursor:pointer}
+#km-trailer-frame{aspect-ratio:16/9;width:100%}
+#km-trailer-frame iframe{width:100%;height:100%;border:0}
+@media(prefers-reduced-motion:reduce){.km11-video-layer{display:none}.km10-hero-photo{opacity:1}}
+@media(max-width:650px){.km11-video-layer{display:none}.km10-hero-photo{opacity:1}}

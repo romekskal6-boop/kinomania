@@ -1,0 +1,141 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KinoMania - Matrix Edition</title>
+
+    {% static 'css/style.css' %}
+</head>
+<body>
+
+    <!-- Tło z bohaterami -->
+    <div class="movie-heroes"></div>
+
+    <!-- Matrix rain -->
+    <canvas id="matrix"></canvas>
+
+    <!-- Zielona nakładka -->
+    <div class="overlay"></div>
+
+    <!-- Okno logowania -->
+    <div class="auth-box">
+
+        <h1 id="typing-title"></h1>
+
+        <div class="tabs">
+            <button id="login-tab" class="active">
+                Logowanie
+            </button>
+
+            <button id="register-tab">
+                Rejestracja
+            </button>
+        </div>
+
+        <!-- LOGOWANIE -->
+        <form id="login-form" method="post">
+            {% csrf_token %}
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Nazwa użytkownika"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Hasło"
+                required
+            >
+
+            <button type="submit" class="submit-btn">
+                Zaloguj
+            </button>
+        </form>
+
+        <!-- REJESTRACJA -->
+        <form id="register-form" style="display:none;">
+
+            <input
+                type="text"
+                placeholder="Nazwa użytkownika"
+            >
+
+            <input
+                type="email"
+                placeholder="Email"
+            >
+
+            <input
+                type="password"
+                placeholder="Hasło"
+            >
+
+            <input
+                type="password"
+                placeholder="Powtórz hasło"
+            >
+
+            <button type="submit" class="submit-btn">
+                Zarejestruj
+            </button>
+
+        </form>
+
+    </div>
+
+    {% static 'js/matrix.js' %}script>
+
+    <script>
+
+        const loginTab = document.getElementById('login-tab');
+        const registerTab = document.getElementById('register-tab');
+
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+
+        loginTab.addEventListener('click', () => {
+
+            loginForm.style.display = 'flex';
+            registerForm.style.display = 'none';
+
+            loginTab.classList.add('active');
+            registerTab.classList.remove('active');
+        });
+
+        registerTab.addEventListener('click', () => {
+
+            loginForm.style.display = 'none';
+            registerForm.style.display = 'flex';
+
+            registerTab.classList.add('active');
+            loginTab.classList.remove('active');
+        });
+
+        const text = "WELCOME TO KINOMANIA";
+
+        let i = 0;
+
+        function typeWriter() {
+
+            if (i < text.length) {
+
+                document.getElementById("typing-title").innerHTML += text.charAt(i);
+
+                i++;
+
+                setTimeout(typeWriter, 80);
+            }
+        }
+
+        typeWriter();
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* KinoMania 23: enhancements without changing the working video background */
+.km23-header .km23-nav{display:flex;align-items:center;gap:clamp(10px,1.4vw,24px)}
+.km23-dropdown{position:relative;color:#d8eee2;font-size:13px;font-weight:750}
+.km23-dropdown summary{cursor:pointer;list-style:none;white-space:nowrap;padding:12px 4px}
+.km23-dropdown summary::-webkit-details-marker{display:none}
+.km23-dropdown summary:after{content:'⌄';margin-left:7px;color:#21ee91}
+.km23-dropdown[open] summary{color:#22ef90}
+.km23-dropdown-panel{position:absolute;right:0;top:100%;z-index:200;background:#0a1d15;border:1px solid #295744;border-radius:12px;min-width:190px;box-shadow:0 16px 35px #000b;padding:10px;display:flex;flex-direction:column;gap:2px}
+.km23-dropdown-panel a,.km23-dropdown-panel button{display:block;padding:11px 12px!important;font-size:13px!important;text-align:left;color:#e7fff0!important;text-decoration:none;border:0;background:transparent;cursor:pointer;width:100%;white-space:nowrap}
+.km23-dropdown-panel a:hover,.km23-dropdown-panel button:hover{background:#153e2b;color:#2df29a!important;border-radius:7px}
+.km23-reel-controls{display:flex;justify-content:flex-end;gap:10px;margin:4px 0 18px;position:relative;z-index:2;clear:both}
+.km23-reel-controls button{width:40px;height:40px;border-radius:50%;border:1px solid #387657;background:#10291e;color:#e7fff3;cursor:pointer;font-size:20px}
+.km23-reel-controls button:hover{background:#1ef08c;color:#05110a}
+.km23-film-reel{display:flex!important;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:#2b8658 #0b1b13;padding-bottom:18px}
+.km23-film-reel .km17-film{flex:0 0 clamp(170px,18vw,238px);scroll-snap-align:start}
+.km23-film-reel .km17-poster{aspect-ratio:2/3}
+.km23-shop-banner{border:1px solid #28664a;border-radius:17px;background:linear-gradient(90deg,#05120ff5,#092015b0 48%,#08130a40),url('/static/img/cinema-bar.jpg') center/cover;min-height:250px;display:flex;align-items:center;padding:clamp(25px,4vw,60px);margin:24px 0 28px}
+.km23-shop-banner div{max-width:560px}.km23-shop-banner span{display:block;color:#21ed8e;letter-spacing:.18em;font-weight:800;font-size:12px}.km23-shop-banner strong{display:block;font-size:clamp(27px,4vw,49px);line-height:1.15;margin:12px 0}.km23-shop-banner p{color:#d2e8db}
+.km23-product-art{position:relative;overflow:hidden;min-height:190px;background:#0b2016}.km23-product-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;filter:brightness(.65);transition:transform .3s}.km23-product-art:hover img{transform:scale(1.05)}.km23-product-art span{position:relative;z-index:2;background:#07170bc9;padding:8px 12px;border-radius:7px}
+@media(max-width:1050px){.km23-header .km23-nav.open{display:flex;flex-direction:column;align-items:stretch}.km23-dropdown-panel{position:static;box-shadow:none}.km23-dropdown{width:100%}}
+@media(max-width:650px){.km23-reel-controls{margin:0 0 12px}.km23-film-reel .km17-film{flex-basis:165px}.km23-shop-banner{min-height:200px}}
+
+/* KinoMania 24: carousel controls on their own row, with hidden native scrollbar */
+.km17-movies .km17-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.km17-movies .km17-heading>a{position:relative;z-index:1;white-space:nowrap}
+.km23-reel-controls{position:static;min-height:44px;align-items:center;margin:8px 0 16px}
+.km23-film-reel{scrollbar-width:none!important;-ms-overflow-style:none;padding-bottom:8px}
+.km23-film-reel::-webkit-scrollbar{display:none}
+@media(max-width:650px){
+ .km17-movies .km17-heading{align-items:flex-start}
+ .km23-reel-controls{margin:10px 0 14px}
+ .km23-reel-controls button{width:38px;height:38px}
+}
+
+/* KinoMania 25 — film selection */
+.km25-feature-film{display:block;width:100%;border:1px solid #1a5d47;border-radius:8px;background:#10261f;color:#2af49b;font:inherit;font-weight:700;padding:10px 8px;margin:8px 0;cursor:pointer;text-align:center}
+.km25-feature-film:hover,.km25-feature-film[aria-pressed=true]{background:#1b4938;border-color:#2af49b}
+.km17-secondary[hidden]{display:none!important}

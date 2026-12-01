@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Seanse
+{% endblock %}
+
+{% block content %}
+
+<div class="content-card">
+
+    <h1 style="color:#00ff41;">
+    SEANSE KINOMANIA
+</h1>
+
+    <form method="get" style="display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:20px 0"><label>Film<br><select name="film" style="padding:10px"><option value="">Wszystkie filmy</option>{% for f in filmy_filtr %}<option value="{{ f.pk }}" {% if selected_film == f.pk|stringformat:"s" %}selected{% endif %}>{{ f.title }}</option>{% endfor %}</select></label><label>Data<br><input type="date" name="data" value="{{ selected_date }}" style="padding:10px"></label><button type="submit" style="padding:11px;background:#00dd80;border:0;border-radius:6px">Filtruj seanse</button><a href="{% url 'seanse' %}">Wyczyść</a></form>
+    {% for seans in seanse %}
+
+        <div
+            style="
+                border:1px solid #00ff41;
+                padding:20px;
+                margin:20px 0;
+                border-radius:10px;
+            "
+        >
+
+            <h2>
+                {{ seans.film.title }}
+            </h2>
+
+            <p>
+                Data: {{ seans.date }}
+            </p>
+
+            <p>
+                Godzina: {{ seans.time }}
+            </p>
+
+            <p>
+                Sala: {{ seans.sala }}
+            </p>
+
+           <a
+    href="{% url 'wybor_miejsc' seans.id %}"
+    class="back-btn"
+>
+    Wybierz miejsca
+</a>
+
+        </div>
+
+    {% empty %}
+
+        <p>
+            Brak nadchodzących seansów. Filmy mogą być zapisane w bazie, ale terminy seansów trzeba uzupełnić.
+            <a href="{% url 'booking_start' %}" class="back-btn" style="display:inline-block;margin-top:18px">Przejdź do wyboru filmu</a>
+        </p>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

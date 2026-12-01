@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}
+Cennik
+{% endblock %}
+
+{% block content %}
+
+<div class="cennik-container">
+
+    <h1>🎟 CENNIK BILETÓW</h1>
+
+    <table class="cennik-table">
+
+        <tr>
+            <th>Rodzaj biletu</th>
+            <th>Cena</th>
+        </tr>
+
+        <tr>
+            <td>Normalny</td>
+            <td>25 zł</td>
+        </tr>
+
+        <tr>
+            <td>Ulgowy</td>
+            <td>20 zł</td>
+        </tr>
+
+        <tr>
+            <td>Student</td>
+            <td>18 zł</td>
+        </tr>
+
+        <tr>
+            <td>Senior</td>
+            <td>18 zł</td>
+        </tr>
+
+        <tr>
+            <td>Dziecko do 12 lat</td>
+            <td>15 zł</td>
+        </tr>
+
+        <tr>
+            <td>VIP</td>
+            <td>35 zł</td>
+        </tr>
+
+    </table>
+
+    <div class="promocje-box">
+
+        <h2> Promocje</h2>
+
+        <ul>
+            <li>Poniedziałek Kinomaniaka -20%</li>
+            <li>Wtorek Studencki -15%</li>
+            <li>Środa Seniora -10%</li>
+            <li>3 bilety lub więcej -5%</li>
+        </ul>
+
+    </div>
+
+</div>
+
+{% endblock %}

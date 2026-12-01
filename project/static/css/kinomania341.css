@@ -1,0 +1,34 @@
+/* KinoMania 34.1 — compact cinema homepage, preserving existing behavior */
+body:has(.km34-home) .main{padding-top:8px!important;padding-bottom:18px!important}
+.km34-home{max-width:1920px!important}
+.km34-top{grid-template-columns:minmax(0,3.55fr) minmax(260px,1fr)!important;gap:9px!important}
+.km34-hero{height:clamp(320px,27vw,405px)!important;min-height:0!important}
+.km34-hero .km17-hero-content{padding:27px 5.5%!important;max-width:620px!important}
+.km34-hero .km17-hero-content h1{font-size:clamp(35px,3.6vw,57px)!important;margin:9px 0 12px!important}
+.km34-hero-copy>p{font-size:13px!important;line-height:1.42!important;-webkit-line-clamp:3}
+.km34-hero .km17-actions{margin-top:14px!important;gap:8px!important}
+.km34-hero .km17-primary,.km34-hero .km17-secondary,.km34-hero-book{padding:11px 13px!important;font-size:10px!important}
+.km34-plus{min-height:0!important}
+.km34-plus-content{padding:17px 19px!important}
+.km34-plus h2{font-size:clamp(28px,2.9vw,42px)!important;margin:10px 0 7px!important}
+.km34-plus ul{gap:8px!important;margin:12px 0 auto!important;font-size:11px!important}
+.km34-plus a{margin-top:11px!important;padding:10px!important}
+.km34-now{padding:12px 16px 10px!important}
+.km34-section-head h2{font-size:19px!important}
+.km34-genres{margin:6px 0 9px!important;gap:5px!important}
+.km34-genres button{padding:6px 11px!important}
+.km34-reel{gap:11px!important}
+.km34-film{flex:0 0 calc((100% - 66px)/7)!important;width:calc((100% - 66px)/7)!important}
+.km34-film .km17-poster{height:auto!important;aspect-ratio:2/3!important}
+.km34-film h3{margin:6px 0 3px!important;font-size:12px!important}
+.km34-film .km17-film-meta{font-size:10px!important}
+.km34-film-bottom{margin-top:6px!important}
+.km34-film .km17-film-buy{padding:6px 8px!important;min-width:72px!important}
+.km34-tiles{gap:7px!important;margin-top:7px!important}
+.km34-tile{height:clamp(145px,12.5vw,205px)!important}
+.km34-tile strong{font-size:14px!important}
+.km34-tile small{font-size:10px!important}
+.km7-header.km23-header{box-shadow:none!important}
+@media(max-width:1250px){.km34-film{flex-basis:calc((100% - 44px)/5)!important;width:calc((100% - 44px)/5)!important}}
+@media(max-width:850px){body:has(.km34-home) .main{padding-top:8px!important}.km34-top{grid-template-columns:1fr!important}.km34-hero{height:410px!important}.km34-plus-content{padding:18px!important}.km34-plus ul{grid-template-columns:repeat(2,minmax(0,1fr))!important}.km34-film{flex-basis:calc((100% - 22px)/3)!important;width:calc((100% - 22px)/3)!important}}
+@media(max-width:550px){.km34-hero{height:380px!important}.km34-hero .km17-hero-content{padding:19px!important;width:100%!important}.km34-hero .km17-hero-content h1{font-size:34px!important}.km34-film{flex-basis:calc((100% - 11px)/2)!important;width:calc((100% - 11px)/2)!important}.km34-plus ul{grid-template-columns:1fr!important}.km34-tile{height:150px!important}}

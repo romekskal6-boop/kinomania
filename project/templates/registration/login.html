@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}Zaloguj się | KinoMania{% endblock %}
+{% block content %}
+<style>
+.km422-login{min-height:calc(100vh - 90px);display:grid;place-items:center;padding:60px 20px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 75% 20%,#0d59364a,transparent 50%),repeating-linear-gradient(90deg,transparent 0 70px,#00ff4108 71px 72px),linear-gradient(135deg,#030907,#081a13 60%,#020604)}
+.km422-login:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,transparent 45%,#00ff4109 46%,transparent 47%);pointer-events:none}
+.km422-login-card{width:min(100%,510px);padding:clamp(26px,5vw,48px);border:1px solid #2d8a5b;border-radius:22px;background:linear-gradient(145deg,#0d231cdd,#050c0add);box-shadow:0 30px 100px #000b,0 0 50px #00ff410b;backdrop-filter:blur(16px)}
+.km422-login .eyebrow{color:#42ee9a;font-size:12px;font-weight:850;letter-spacing:.22em;text-transform:uppercase}.km422-login h1{font-size:clamp(34px,6vw,48px);color:#fff;margin:12px 0 6px;letter-spacing:-.05em}.km422-login h1 span{color:#00ff80}.km422-login .intro{color:#b2ccbf;line-height:1.6;margin-bottom:32px}.km422-login label{display:block;font-weight:750;color:#e4f8ec;margin:18px 0 8px;font-size:13px;letter-spacing:.07em}.km422-login input{width:100%;box-sizing:border-box;padding:15px 16px;background:#10261e;color:white;border:1px solid #35694e;border-radius:10px;font:inherit}.km422-login input:focus{outline:2px solid #00ef7b;outline-offset:2px}.km422-login button{width:100%;margin-top:26px;padding:16px;border:0;border-radius:10px;background:#00ec79;color:#03140b;font-weight:900;cursor:pointer}.km422-login button:hover{background:#57ffad}.km422-login .register{text-align:center;margin:26px 0 0;color:#b9d0c4}.km422-login a{color:#48ffa0;font-weight:800}.km422-login .error{background:#451b22;color:#ffced2;border:1px solid #a74b58;border-radius:9px;padding:12px}
+</style>
+<section class="km422-login"><div class="km422-login-card"><div class="eyebrow">KinoMania / Strefa widza</div><h1>Witaj w <span>KinoManii.</span></h1><p class="intro">Zaloguj się, aby rezerwować miejsca, odbierać bilety i korzystać z KinoMania+.</p>
+{% if form.errors %}<p class="error" role="alert">Nieprawidłowy login lub hasło. Spróbuj ponownie.</p>{% endif %}
+<form method="post">{% csrf_token %}{% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+<label for="km422-username">LOGIN</label><input id="km422-username" name="username" autocomplete="username" required autofocus>
+<label for="km422-password">HASŁO</label><input id="km422-password" type="password" name="password" autocomplete="current-password" required>
+<button type="submit">ZALOGUJ SIĘ DO KINOMANII →</button></form>
+<p class="register">Nie masz konta? <a href="{% url 'register' %}">Zarejestruj się</a></p></div></section>
+{% endblock %}

@@ -1,0 +1,42 @@
+/* KinoMania 34.2 — Pixel Perfect home. Isolated CSS, no backend changes. */
+body:has(.km34-home) .main{padding-top:4px!important;padding-bottom:12px!important}
+.km34-home{max-width:1900px!important}
+.km34-top{grid-template-columns:minmax(0,3.65fr) minmax(270px,1fr)!important;gap:8px!important}
+.km34-hero{height:clamp(310px,23vw,355px)!important;min-height:0!important}
+.km34-hero .km17-hero-content{padding:22px 5.3%!important;width:72%!important;max-width:620px!important}
+.km34-hero .km17-hero-content h1{font-size:clamp(35px,3.1vw,53px)!important;margin:8px 0 10px!important}
+.km34-hero-copy>p{font-size:12px!important;line-height:1.4!important;-webkit-line-clamp:3!important;max-width:365px!important}
+.km34-hero .km17-actions{margin-top:13px!important;gap:8px!important}
+.km34-hero .km17-primary,.km34-hero .km17-secondary,.km34-hero-book{padding:10px 12px!important;font-size:10px!important}
+.km34-hero .km26-showcase-controls{bottom:10px!important}
+.km34-plus{min-height:0!important}
+.km34-plus-content{padding:15px 18px!important}
+.km34-plus h2{font-size:clamp(29px,2.5vw,38px)!important;margin:8px 0 7px!important}
+.km34-plus p{font-size:9px!important}
+.km34-plus ul{gap:6px!important;margin:10px 0 auto!important;font-size:10px!important;position:relative;z-index:2}
+.km34-plus a{margin-top:10px!important;padding:9px!important;position:relative;z-index:3}
+.km34-plus:after{right:-32px!important;top:9%!important;opacity:.5!important}
+.km342-member-card{position:absolute;right:12px;top:38px;width:108px;height:64px;border:1px solid #22f79a80;border-radius:8px;background:linear-gradient(125deg,#152f29,#07120f 60%,#0d5a35);transform:rotate(-13deg);box-shadow:0 8px 22px #0009,0 0 22px #00ec7033;display:flex;flex-direction:column;justify-content:space-between;padding:9px;z-index:1;pointer-events:none}
+.km342-member-card:before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 60%,#00e97835 61%,transparent 63%)}
+.km342-member-card strong{font-size:11px;letter-spacing:1px;color:#f2fff7;line-height:1}.km342-member-card strong span{color:#00ed75}.km342-member-card small{font-size:6px;letter-spacing:2px;color:#8edcb1}
+.km34-now{padding:9px 14px 8px!important}
+.km34-section-head h2{font-size:18px!important}
+.km34-genres{margin:4px 0 7px!important;gap:4px!important}
+.km34-genres button{padding:5px 9px!important;font-size:10px!important}
+.km34-reel{gap:9px!important;padding-bottom:4px!important;align-items:stretch!important}
+.km34-film{flex:0 0 calc((100% - 54px)/7)!important;width:calc((100% - 54px)/7)!important;min-width:0!important}
+.km34-film .km17-poster{height:clamp(155px,13.4vw,195px)!important;aspect-ratio:auto!important}
+.km34-film .km17-poster img{object-fit:cover!important;object-position:center 23%!important}
+.km34-film h3{font-size:11px!important;margin:5px 0 2px!important}
+.km34-film .km17-film-meta{font-size:9px!important}
+.km34-film-bottom{margin-top:5px!important}
+.km34-age{font-size:9px!important;padding:2px 4px!important}
+.km34-film .km17-film-buy{padding:5px 7px!important;min-width:65px!important;font-size:8px!important}
+.km34-reel-arrow{flex-basis:24px!important;width:24px!important}
+.km34-reel-wrap{gap:6px!important}
+.km34-tiles{gap:6px!important;margin-top:5px!important}
+.km34-tile{height:clamp(125px,11vw,170px)!important}
+.km34-tile strong{font-size:13px!important}.km34-tile small{font-size:10px!important}
+@media(max-width:1200px){.km34-film{flex-basis:calc((100% - 36px)/5)!important;width:calc((100% - 36px)/5)!important}.km34-film .km17-poster{height:185px!important}}
+@media(max-width:850px){.km34-top{grid-template-columns:1fr!important}.km34-hero{height:355px!important}.km34-plus{min-height:210px!important}.km34-plus ul{grid-template-columns:repeat(2,minmax(0,1fr))!important}.km34-film{flex-basis:calc((100% - 18px)/3)!important;width:calc((100% - 18px)/3)!important}.km34-film .km17-poster{height:190px!important}}
+@media(max-width:550px){.km34-hero{height:355px!important}.km34-hero .km17-hero-content{padding:17px!important;width:100%!important}.km34-hero .km17-hero-content h1{font-size:33px!important}.km34-plus ul{grid-template-columns:1fr!important}.km342-member-card{right:14px;top:26px;transform:rotate(-12deg) scale(.8);transform-origin:top right}.km34-film{flex-basis:calc((100% - 9px)/2)!important;width:calc((100% - 9px)/2)!important}.km34-film .km17-poster{height:190px!important}.km34-tile{height:130px!important}}

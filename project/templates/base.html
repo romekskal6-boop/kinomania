@@ -1,0 +1,545 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}
+            KinoMania
+        {% endblock %}
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+.trailer-modal{
+    display:none;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,.9);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.trailer-content{
+    width:80%;
+    height:80%;
+    position:relative;
+}
+
+.trailer-content iframe{
+    width:100%;
+    height:100%;
+    border:none;
+    border-radius:15px;
+}
+
+.close-btn{
+    position:absolute;
+    right:-10px;
+    top:-40px;
+
+    color:white;
+    font-size:32px;
+    cursor:pointer;
+}
+
+        .btn-play{
+    background:#00ff66;
+    color:black;
+    border:none;
+    padding:15px 28px;
+    border-radius:12px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.btn-play:hover{
+    transform:translateY(-2px);
+}
+
+        :root{
+            --bg:#050505;
+            --panel:#0d0d0d;
+            --panel-hover:#151515;
+
+            --green:#00ff66;
+            --green-dark:#00cc55;
+
+            --text:#ffffff;
+            --text-muted:#9a9a9a;
+
+            --border:#1f1f1f;
+        }
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Inter',sans-serif;
+            background:var(--bg);
+            color:var(--text);
+            min-height:100vh;
+        }
+
+        /* =========================
+           NAVBAR
+        ========================== */
+
+        .navbar{
+            position:fixed;
+            top:0;
+            left:0;
+
+            width:100%;
+            height:80px;
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            padding:0 40px;
+
+            background:#080808;
+
+            border-bottom:1px solid var(--border);
+
+            z-index:1000;
+        }
+
+        .logo{
+            text-decoration:none;
+
+            color:var(--green);
+
+            font-size:34px;
+            font-weight:800;
+
+            letter-spacing:3px;
+        }
+
+        .nav-links{
+            display:flex;
+            align-items:center;
+            gap:30px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+
+            color:#bdbdbd;
+
+            font-size:15px;
+            font-weight:500;
+
+            transition:.25s;
+        }
+
+        .nav-links a:hover{
+            color:var(--green);
+        }
+
+        .logout-btn{
+            background:none;
+            border:none;
+
+            color:#bdbdbd;
+
+            cursor:pointer;
+
+            font-size:15px;
+            font-weight:500;
+
+            font-family:'Inter',sans-serif;
+
+            transition:.25s;
+        }
+
+        .logout-btn:hover{
+            color:var(--green);
+        }
+
+        /* =========================
+           MAIN
+        ========================== */
+
+        .main{
+            width:100%;
+            min-height:100vh;
+
+            max-width:1400px;
+
+            margin:0 auto;
+
+            padding-top:120px;
+            padding-left:30px;
+            padding-right:30px;
+            padding-bottom:40px;
+        }
+
+        /* =========================
+           WSPÓLNE KARTY
+        ========================== */
+
+        .content-card{
+            background:var(--panel);
+
+            border:1px solid var(--border);
+
+            border-radius:18px;
+
+            padding:30px;
+
+            margin-bottom:25px;
+        }
+
+        /* =========================
+           FORMY
+        ========================== */
+
+        input,
+        textarea,
+        select{
+            width:100%;
+
+            padding:14px;
+
+            background:#101010;
+
+            color:white;
+
+            border:1px solid #222;
+
+            border-radius:10px;
+
+            font-size:15px;
+
+            font-family:'Inter',sans-serif;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus{
+            outline:none;
+
+            border-color:var(--green);
+        }
+
+        /* =========================
+           BUTTONY
+        ========================== */
+
+        button,
+        .btn{
+            display:inline-block;
+
+            background:var(--green);
+
+            color:black;
+
+            border:none;
+
+            border-radius:10px;
+
+            padding:12px 20px;
+
+            font-weight:700;
+
+            text-decoration:none;
+
+            cursor:pointer;
+
+            transition:.25s;
+        }
+
+        button:hover,
+        .btn:hover{
+            background:var(--green-dark);
+        }
+
+        /* =========================
+           LOGOWANIE / REJESTRACJA
+        ========================== */
+
+        .login-card,
+        .access-panel{
+            max-width:600px;
+
+            margin:40px auto;
+
+            background:var(--panel);
+
+            border:1px solid var(--border);
+
+            border-radius:20px;
+
+            padding:40px;
+        }
+
+        .login-card h1,
+        .access-title{
+            text-align:center;
+
+            color:var(--green);
+
+            margin-bottom:15px;
+        }
+
+        .login-subtitle,
+        .access-subtitle{
+            text-align:center;
+
+            color:var(--text-muted);
+
+            margin-bottom:30px;
+        }
+
+        /* =========================
+           CINEMA SEATS
+        ========================== */
+
+        .screen{
+            width:100%;
+
+            max-width:1000px;
+
+            margin:0 auto 40px;
+
+            padding:20px;
+
+            text-align:center;
+
+            background:#e0e0e0;
+
+            color:black;
+
+            font-weight:700;
+
+            border-radius:20px;
+        }
+
+        .seats-row{
+            display:flex;
+            justify-content:center;
+            gap:12px;
+
+            margin-bottom:12px;
+        }
+
+        .row-label{
+            width:40px;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+            color:var(--green);
+            font-weight:700;
+        }
+
+        .seat{
+            width:50px;
+            height:50px;
+
+            display:flex;
+            align-items:center;
+            justify-content:center;
+
+            background:#111;
+
+            border:1px solid var(--green);
+
+            border-radius:10px;
+
+            color:var(--green);
+
+            cursor:pointer;
+
+            transition:.2s;
+        }
+
+        .seat:hover{
+            background:#1a1a1a;
+        }
+
+        .occupied{
+            background:#cc3333 !important;
+            border-color:#cc3333 !important;
+            color:white;
+            cursor:not-allowed;
+        }
+
+        .legend{
+            display:flex;
+            justify-content:center;
+            gap:25px;
+
+            margin:20px 0;
+        }
+
+        .free,
+        .selected-seat,
+        .occupied-seat{
+            width:20px;
+            height:20px;
+            display:inline-block;
+            border-radius:4px;
+        }
+
+        .free{
+            background:#00ff66;
+        }
+
+        .selected-seat{
+            background:gold;
+        }
+
+        .occupied-seat{
+            background:#cc3333;
+        }
+
+        /* =========================
+           FILMY
+        ========================== */
+
+        .movie-rating{
+            color:gold;
+            font-weight:700;
+        }
+
+        .premiere-container{
+            display:flex;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+
+        .premiere-card{
+            width:230px;
+
+            overflow:hidden;
+
+            background:#111;
+
+            border:1px solid #222;
+
+            border-radius:16px;
+
+            transition:.25s;
+        }
+
+        .premiere-card:hover{
+            transform:translateY(-5px);
+            border-color:var(--green);
+        }
+
+        .premiere-card img{
+            width:100%;
+            height:340px;
+
+            object-fit:cover;
+        }
+
+        .premiere-card h2{
+            color:var(--green);
+
+            font-size:20px;
+
+            padding:15px 15px 10px;
+        }
+
+        .premiere-card p{
+            padding:0 15px 15px;
+            color:#cfcfcf;
+        }
+
+    .km39-owner-link{color:#051108!important;background:#00ff41;border:1px solid #00ff41;border-radius:10px;padding:10px 13px;font-weight:800!important;white-space:nowrap}.km39-owner-link:hover{background:#8affac;color:#061308!important}
+</style>
+<link rel="stylesheet" href="/static/css/portal3.css">
+<link rel="stylesheet" href="{% static 'css/matrix4.css' %}">
+<link rel="stylesheet" href="{% static 'css/matrix5.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania5.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania7.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania8.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania9.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania10.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania11.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania12.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania13.css' %}">
+<link rel="stylesheet" href="{% static 'css/kinomania15.css' %}?v=15">
+<link rel="stylesheet" href="{% static 'css/kinomania17.css' %}?v=18">
+<link rel="stylesheet" href="{% static 'css/kinomania20.css' %}?v=20">
+<link rel="stylesheet" href="{% static 'css/kinomania21.css' %}?v=22">
+<link rel="stylesheet" href="{% static 'css/kinomania23.css' %}?v=24">
+<link rel="stylesheet" href="{% static 'css/kinomania26.css' %}?v=26">
+<link rel="stylesheet" href="{% static 'css/kinomania34.css' %}?v=34">
+<link rel="stylesheet" href="{% static 'css/kinomania341.css' %}?v=341">
+<link rel="stylesheet" href="{% static 'css/kinomania342.css' %}?v=342">
+<link rel="stylesheet" href="{% static 'css/kinomania35.css' %}?v=3502">
+<link rel="stylesheet" href="{% static 'css/kinomania36.css' %}?v=3601">
+<style>
+/* KinoMania 36.3: product details, clean product photographs, compact branding */
+.km36-brand img{width:210px!important;height:50px!important;max-height:50px!important;object-fit:contain!important;object-position:left center!important}
+.km37-art img{width:100%;height:100%;object-fit:cover;filter:none!important;transform:none!important}
+.km37-art>span{display:none!important}
+.km37-detail{display:block;margin:10px 0 14px;padding:0;background:none;border:0;color:#00e676;font-weight:700;cursor:pointer;text-align:left;font-size:13px}
+.km37-detail:hover{text-decoration:underline}
+.km37-modal{background:#06140f;color:#f4fff8;border:1px solid #16835a;border-radius:18px;padding:28px;max-width:min(880px,94vw);width:100%;box-shadow:0 25px 100px #000c}
+.km37-modal::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(7px)}
+.km37-modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.km37-modal-grid img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:#061c14;border-radius:12px}
+.km37-modal h2{font-size:clamp(24px,3vw,38px);margin:14px 0}
+.km37-modal p{color:#b9d3c6;line-height:1.65}
+.km37-modal strong{font-size:28px;display:block;margin:20px 0}
+.km37-eyebrow{font-size:11px;letter-spacing:2px;color:#00e676}
+.km37-modal .km37-note{font-size:12px;color:#8fa89d}
+.km37-buy{display:inline-block;padding:13px 22px;border-radius:8px;background:#00e676;color:#001b10!important;font-weight:800;text-decoration:none}
+.km37-close{position:absolute;right:15px;top:10px;border:0;background:transparent;color:white;font-size:34px;cursor:pointer}
+@media(max-width:650px){.km37-modal-grid{grid-template-columns:1fr}.km37-modal{padding:20px}.km37-modal-grid img{max-height:290px}}
+</style><link rel="stylesheet" href="{% static 'css/km364-quality.css' %}">
+<style id="km366-brand-final">.km7-header .km36-brand{display:flex!important;align-items:center!important;width:210px!important;min-width:210px!important;height:52px!important;overflow:visible!important;flex:0 0 210px!important}.km7-header .km36-brand img{display:block!important;width:210px!important;height:50px!important;max-height:none!important;object-fit:contain!important;object-position:left center!important}@media(max-width:650px){.km7-header .km36-brand{width:170px!important;min-width:170px!important;flex-basis:170px!important}.km7-header .km36-brand img{width:170px!important;height:42px!important}}</style><style id="kinomania381-repertoire-offset">body:has(.km381-repertoire) .main{padding-top:clamp(88px,7vw,110px)!important}body:has(.km381-repertoire) .km381-repertoire{scroll-margin-top:100px}@media(max-width:850px){body:has(.km381-repertoire) .main{padding-top:82px!important}}</style><link rel="stylesheet" href="{% static 'css/kinomania383.css' %}?v=383"><link rel="stylesheet" href="{% static 'css/kinomania386.css' %}?v=386"><style id="km41-ui">:root{color-scheme:dark}html{scroll-behavior:smooth}button,a,input,select{transition:background-color .18s ease,border-color .18s ease,box-shadow .18s ease}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #00ff41;outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}@media(max-width:650px){img{max-width:100%;height:auto}table{max-width:100%}}</style><link rel="stylesheet" href="{% static 'css/km433-mobile.css' %}?v=433"></head>
+<body>
+
+<header class="km7-header km23-header"><a class="km7-brand km36-brand" href="{% url 'home' %}" aria-label="KinoMania — strona główna"><img src="{% static 'img/kinomania-logo.svg' %}?v=366" alt="KinoMania — więcej niż kino" width="210" height="48"></a><button class="km7-menu-toggle" type="button" aria-expanded="false" aria-controls="km7nav" onclick="let n=document.getElementById('km7nav');let x=n.classList.toggle('open');this.setAttribute('aria-expanded',x)">Menu</button><nav id="km7nav" class="km7-nav km23-nav" aria-label="Nawigacja główna"><a href="{% url 'repertuar' %}">Repertuar</a><a href="{% url 'premiery' %}">Premiery</a><a class="km7-buy" href="{% url 'booking_start' %}">Kup bilet</a><a href="{% url 'shop' %}">Bar i merch</a><a href="{% url 'klub' %}">KinoMania+</a><details class="km23-dropdown"><summary>Odkryj kino</summary><div class="km23-dropdown-panel"><a href="{% url 'kino' %}">Nasze kino</a><a href="{% url 'promocje' %}">Promocje</a><a href="{% url 'o_nas' %}">O nas</a><a href="{% url 'regulamin' %}">Regulamin</a><a href="{% url 'kontakt' %}">Kontakt</a></div></details>{% if user.is_authenticated and user.username == 'romek' and user.is_active and user.is_staff and user.is_superuser %}<a class="km39-owner-link" href="{% url 'manager_dashboard' %}" aria-label="Panel menedżera">⚙ Menedżer</a>{% endif %}{% if user.is_authenticated %}<details class="km23-dropdown"><summary>Moje konto</summary><div class="km23-dropdown-panel"><a href="{% url 'rezerwacje' %}">Moje bilety</a><a href="{% url 'club_account' %}">Moje punkty</a><a href="{% url 'profile' %}">Profil</a><a href="{% url 'notification_center' %}">Powiadomienia</a><a href="{% url 'support_my_tickets' %}">Moje zgłoszenia</a><form action="{% url 'logout' %}" method="post">{% csrf_token %}<button type="submit">Wyloguj</button></form></div></details>{% else %}<a href="{% url 'login' %}">Zaloguj</a>{% endif %}</nav><div class="km35-tools"><a href="{% url 'repertuar' %}" title="Szukaj filmu" aria-label="Szukaj filmu">⌕</a><a href="{% url 'shop' %}" title="Bar i merch" aria-label="Bar i merch">🛒</a></div></header>
+<main class="main">
+{% if messages %}<div role="status" style="margin:15px 0">{% for message in messages %}<p style="padding:12px 18px;background:#173320;border:1px solid #368452;border-radius:8px">{{ message }}</p>{% endfor %}</div>{% endif %}
+
+
+{% block content %}
+    {% endblock %}
+
+</main>
+
+<footer class="km386-footer" aria-label="Stopka KinoMania"><div class="km386-footer-inner"><div class="km386-footer-top"><div><h2>O NAS</h2><a href="{% url 'o_nas' %}">Poznaj KinoManię</a><a href="{% url 'footer_page' 'aktualnosci' %}">Aktualności filmowe</a><a href="{% url 'footer_page' 'kariera' %}">Kariera</a><a href="{% url 'newsletter' %}">Newsletter</a><a href="{% url 'kontakt' %}">Centrum pomocy</a></div><div><h2>OFERTY</h2><a href="{% url 'klub' %}">KinoMania+</a><a href="{% url 'promocje' %}">Promocje i vouchery</a><a href="{% url 'footer_page' 'urodziny' %}">Urodziny w kinie</a><a href="{% url 'footer_page' 'wydarzenia' %}">Wydarzenia prywatne</a><h2>OFERTY DLA FIRM</h2><a href="{% url 'footer_page' 'dla-firm' %}">Vouchery dla firm</a><a href="{% url 'footer_page' 'dla-firm' %}">Wynajem sal i strefa VIP</a></div><div><h2>INFORMACJE</h2><a href="{% url 'regulamin' %}">Regulamin</a><a href="{% url 'footer_page' 'prywatnosc' %}">Polityka prywatności</a><a href="{% url 'footer_page' 'cookies' %}">Polityka cookies</a><button type="button" class="km386-footer-link" onclick="window.KinoManiaCookies.open()">Zarządzaj cookies</button><a href="{% url 'footer_page' 'dostepnosc' %}">Dostępność</a><a href="{% url 'footer_page' 'reklama' %}">Reklama i partnerstwa</a></div><div><h2>OBSERWUJ NAS</h2><p>Oficjalne kanały społecznościowe nie zostały jeszcze uruchomione.</p><h2>APLIKACJA MOBILNA</h2><p>Wersje Android i iOS są planowane — nie udostępniamy fikcyjnych linków do pobrania.</p><a href="{% url 'kontakt' %}">Napisz do nas</a></div></div><div class="km386-footer-bottom"><div><strong>KINO<span>MANIA</span></strong><p>© 2026 KinoMania. Projekt edukacyjny — kino i oferty demonstracyjne.</p></div><a class="km386-footer-buy" href="{% url 'booking_start' %}">🎟 KUP BILET</a></div></div></footer>
+<div class="km386-cookie-banner" id="km386-cookie-banner" role="dialog" aria-label="Ustawienia cookies" hidden><div><strong>Twoja prywatność</strong><p>Używamy niezbędnych mechanizmów sesji i CSRF. Dodatkowe preferencje są wyłącznie demonstracyjne i nie uruchamiają reklam ani analityki.</p><label><input id="km386-optional" type="checkbox"> Zapamiętaj zgodę na opcjonalne cookies (demo)</label></div><div class="km386-cookie-actions"><button id="km386-save" type="button">Zapisz wybór</button><button id="km386-necessary" type="button">Tylko niezbędne</button></div></div>
+<script src="{% static 'js/kinomania386.js' %}?v=386" defer></script>
+
+
+<script src="{% static 'js/portal3.js' %}?v=18" defer></script>
+<script src="{% static 'js/kinomania20.js' %}?v=20" defer></script>
+<script src="{% static 'js/kinomania21.js' %}?v=22" defer></script>
+
+<script src="{% static 'js/kinomania23.js' %}?v=23" defer></script>
+<script src="{% static 'js/kinomania25.js' %}?v=25" defer></script>
+<script src="{% static 'js/kinomania26.js' %}?v=26" defer></script>
+<aside class="km383-chat" aria-label="Pomoc KinoMania"><div class="km383-chat-panel" id="km383-chat-panel" role="region" aria-label="Asystent FAQ"><div class="km383-chat-head">KinoMania • Pomoc 24/7 (automat)</div><div class="km383-chat-log" id="km383-chat-log" aria-live="polite"><p>Cześć! Jestem automatycznym asystentem FAQ. Pomogę znaleźć informacje o biletach, seansach i koncie. Nie jestem konsultantem na żywo.</p></div><div class="km383-chat-suggest"><button type="button" data-q="Jak kupić bilet?">Bilety</button><button type="button" data-q="Jak anulować rezerwację?">Anulowanie</button><button type="button" data-q="Czy płatność jest prawdziwa?">Płatność</button><button type="button" data-q="Jak skontaktować się z kinem?">Kontakt</button></div><form class="km383-chat-form" id="km383-chat-form"><input id="km383-chat-input" aria-label="Twoje pytanie" maxlength="250" placeholder="Zadaj pytanie..." required><button type="submit">Wyślij</button></form></div><button type="button" class="km383-chat-toggle" id="km383-chat-toggle" aria-expanded="false" aria-controls="km383-chat-panel">✦ Pomoc</button></aside><script src="{% static 'js/kinomania383.js' %}?v=383" defer></script></body>
+</html>

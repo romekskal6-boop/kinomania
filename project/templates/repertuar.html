@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% load static %}
+{% block title %}Repertuar — KinoMania Premium{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/kinomania32.css' %}">
+<section class="km32-repertoire km381-repertoire">
+  <div class="km32-heading"><span class="km32-eyebrow">KINOMANIA / WIELKI EKRAN</span><h1>Odkryj <em>repertuar</em></h1><p>Znajdź film, wybierz seans i zarezerwuj swoje miejsce.</p></div>
+  <form method="get" class="km381-search" role="search" aria-label="Wyszukiwarka repertuaru">
+    <div class="km381-field km381-query"><label for="film-query">Film lub opis</label><input id="film-query" name="q" value="{{ query|default:'' }}" placeholder="Wpisz tytuł filmu…" autocomplete="off"></div>
+    <div class="km381-field km381-genre"><label for="db-genre">Gatunek</label><select id="db-genre" name="gatunek"><option value="">Wszystkie gatunki</option>{% for g in gatunki_filtr %}<option value="{{ g.pk }}" {% if gatunek_id == g.pk|stringformat:"s" %}selected{% endif %}>{{ g.nazwa }}</option>{% endfor %}</select></div>
+    <button class="km381-submit" type="submit">Pokaż filmy</button>
+    <a class="km381-reset" href="{% url 'repertuar' %}">Wyczyść</a>
+  </form>
+  <div class="km381-results"><span>Wybierz film i sprawdź dostępne seanse</span><strong id="km32-count" aria-live="polite"></strong></div>
+  <div class="km32-grid" id="km32-films">{% for film in filmy %}<article class="km32-card" data-genre="{% for gatunek in film.gatunki.all %}{{ gatunek.nazwa|lower }} {% endfor %}{{ film.extra.genre|default:''|lower }}"><a class="km32-poster" href="{% url 'booking_start' %}?film={{ film.pk }}" aria-label="Wybierz seans: {{ film.title }}">{% if film.extra.poster_url %}<img src="{{ film.extra.poster_url }}" alt="Plakat: {{ film.title }}" loading="lazy">{% elif film.poster %}<img src="{{ film.poster.url }}" alt="Plakat: {{ film.title }}" loading="lazy">{% else %}<div class="km32-no-poster">KINOMANIA</div>{% endif %}<span class="km32-overlay">Wybierz seans</span></a><div class="km32-info"><h2>{{ film.title }}</h2><p style="color:#8af0b9;font-size:.85rem">{% for gatunek in film.gatunki.all %}{{ gatunek.nazwa }}{% if not forloop.last %} · {% endif %}{% empty %}{{ film.extra.genre|default:"Gatunek do uzupełnienia" }}{% endfor %}</p><p>{{ film.description|default:'Odkryj film na wielkim ekranie.'|truncatechars:125 }}</p><a href="{% url 'booking_start' %}?film={{ film.pk }}">Sprawdź seanse <span aria-hidden="true">→</span></a></div></article>{% empty %}<p class="km32-empty">Nie znaleziono filmów. Spróbuj innej frazy.</p>{% endfor %}</div>
+
+</section>
+
+{% endblock %}

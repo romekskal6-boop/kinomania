@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Kup bilet | KinoMania Premium{% endblock %}
+{% block content %}
+<link rel="stylesheet" href="/static/css/booking28.css?v=28">
+<main class="km28-shell"><div class="km28-step">REZERWACJA <span>01 / 04</span></div>
+<h1>Wybierz swój <em>seans</em></h1><p class="km28-sub">Najpierw film, potem dzień i godzina. Zarezerwuj miejsca w kilku kliknięciach.</p>
+<form class="km28-film-form" method="get"><label for="film">Film z repertuaru</label><div class="km28-form-line"><select id="film" name="film" required><option value="">Wybierz film</option>{% for film in films %}<option value="{{ film.pk }}" {% if selected.pk == film.pk %}selected{% endif %}>{{ film.title }}</option>{% endfor %}</select><button class="km28-primary" type="submit">Pokaż terminy</button></div></form>
+{% if selected %}<section class="km28-panel"><div class="km28-section-top"><div><span class="km28-kicker">DOSTĘPNE TERMINY</span><h2>{{ selected.title }}</h2></div><span class="km28-pill">{{ shows|length }} seansów</span></div>
+{% if day_groups %}<div class="km28-days" role="tablist" aria-label="Wybierz dzień seansu">{% for day,items in day_groups %}<button type="button" class="km28-day {% if forloop.first %}active{% endif %}" data-day="day{{ forloop.counter }}" role="tab" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"><small>{{ day|date:'D' }}</small><strong>{{ day|date:'d.m' }}</strong><small>{{ items|length }} seansów</small></button>{% endfor %}</div>
+{% for day,items in day_groups %}<div class="km28-shows" id="day{{ forloop.counter }}" {% if not forloop.first %}hidden{% endif %}><h3>{{ day|date:'l, d E Y' }}</h3><div class="km28-show-grid">{% for show in items %}<a class="km28-show" href="{% url 'wybor_miejsc' show.pk %}"><strong>{{ show.time|time:'H:i' }}</strong><span>{{ show.sala }}</span><small>Wybierz miejsca →</small></a>{% endfor %}</div></div>{% endfor %}
+{% else %}<div class="km28-empty">Nie ma przyszłych seansów tego filmu. Wybierz inny tytuł lub poproś administratora o uzupełnienie repertuaru.</div>{% endif %}</section>{% endif %}</main>
+<script>document.querySelectorAll('.km28-day').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.km28-day').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-selected',b===button?'true':'false')});document.querySelectorAll('.km28-shows').forEach(p=>p.hidden=p.id!==button.dataset.day)}));</script>
+{% endblock %}

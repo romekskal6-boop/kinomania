@@ -1,0 +1,1 @@
+{% extends "admin/base.html" %}{% load static %}{% block title %}{{ title }} | KinoMania{% endblock %}{% block branding %}<h1 id="site-name"><a href="{% url 'admin:index' %}">▸ KinoMania <span style="font-weight:400">| Administracja</span></a></h1>{% endblock %}{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'css/km433-admin.css' %}">{% endblock %}

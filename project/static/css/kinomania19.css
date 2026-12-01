@@ -1,0 +1,10 @@
+/* KinoMania 19: muted cinematic hero trailer. Poster remains as fallback. */
+.km17-hero{isolation:isolate}
+.km19-video-background{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .8s ease;background:transparent}
+.km19-video-background.km19-playing{opacity:1}
+.km19-video-mount{position:absolute;inset:0;overflow:hidden}
+.km19-video-mount iframe{position:absolute;left:50%;top:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);min-width:100%;min-height:100%;transform:translate(-50%,-50%);border:0;pointer-events:none}
+.km17-hero:before{z-index:-2}
+.km17-hero:after{z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(3,13,10,.95) 0%,rgba(3,13,10,.85) 30%,rgba(3,13,10,.38) 68%,rgba(3,13,10,.18) 100%);height:auto;inset:0}
+.km17-hero-content{z-index:2}
+@media(max-width:767px),(prefers-reduced-motion:reduce){.km19-video-background{display:none!important}}
